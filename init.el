@@ -463,7 +463,11 @@
  '(ffmpeg-recorder-audio-stream "pulse")
  '(ffmpeg-recorder-vcodec "libx264")
  '(ffmpeg-saved-filters
-   '(("bbo-no-ads" \`
+   '(("house-of-bridge" \`
+      (((0:v:0) (crop (\,@ (screen-coords 0 116 1920 1080))) (scr))
+       ((0:v:1) (scale 300 168) (cam))
+       ((scr cam) (overlay 10 (\, (- 1070 116 168))) (vid))))
+     ("bbo-no-ads" \`
       (((0:v:0) (split 2) (scr1 scr2))
        ((scr1) (crop (\,@ (screen-coords 0 850 1340 1040)))
         (boxblur 5) (chat))
@@ -507,7 +511,7 @@
  '(ispell-dictionary "en_GB")
  '(ispell-program-name "hunspell")
  '(js-indent-level 2)
- '(lsp-keymap-prefix "C-l")
+ '(lsp-keymap-prefix "C-l" t)
  '(lua-indent-level 2)
  '(mu4e-drafts-folder "/marcin-jarmuzynski/[Gmail].Wersje robocze")
  '(mu4e-get-mail-command "offlineimap -o")
