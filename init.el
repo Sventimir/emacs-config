@@ -196,9 +196,8 @@
               ("C-c C-t" . 'haskell-doc-show-type)
               ("C-c t" . (lambda ()
                            (interactive)
-                           (setq-local haskell-compile-stack-build-command "stack test")
-                           (haskell-compile)
-                           (setq-local haskell-compile-stack-build-command "stack build --fast")))))
+                           (let ((haskell-compile-stack-build-command "stack test"))
+                             (haskell-compile))))))
 
 ;; OCaml
 (use-package tuareg
